@@ -46,8 +46,12 @@ public class Player_Charge : MonoBehaviour
 
     // Outros scripts do player
     private PlayerDash playerdash;
-
+    [Header ("CameraShake")] 
     private CinemachineImpulseSource impulseSource;
+
+    [Header("PartycleSystem")]
+    
+    [SerializeField] private GameObject partycleSystem;
 
     void Start()
     {
@@ -247,7 +251,9 @@ public class Player_Charge : MonoBehaviour
         if (isCharging && hit.gameObject.CompareTag(destructibleTag))
         {
             audioSource.PlayOneShot(deathEnemyClip); // Toca o som de destruição
+            Instantiate(partycleSystem, hit.transform.position, Quaternion.identity); 
             Destroy(hit.gameObject);
+           
         }
 
         // Colisão com Inimigos
@@ -263,6 +269,7 @@ public class Player_Charge : MonoBehaviour
         {
             // Em Charge: quem morre é o INIMIGO
             audioSource.PlayOneShot(deathEnemyClip); // Toca o som de destruição
+            Instantiate(partycleSystem, hit.transform.position, Quaternion.identity); 
 
             KeyEnemy keyEnemy = hit.gameObject.GetComponent<KeyEnemy>();
 

@@ -3506,7 +3506,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3853606403432204603, guid: 3b84af3a24f78bf458da6534a2d1e110, type: 3}
       propertyPath: shakeAmount
-      value: 1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 7145434976737839566, guid: 3b84af3a24f78bf458da6534a2d1e110, type: 3}
       propertyPath: m_LocalPosition.x
