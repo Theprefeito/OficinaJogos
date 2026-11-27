@@ -258,7 +258,7 @@ public class Player_Charge : MonoBehaviour
 
         // Colisão com Inimigos
         if (!hit.gameObject.CompareTag("Enemy")) return;
-
+        
         // O shake é só efeito visual: se não existir CameraShakeManager na cena, não pode travar a lógica de morte
         if (CameraShakeManager.Instance != null)
         {
@@ -287,6 +287,8 @@ public class Player_Charge : MonoBehaviour
             // Fora do Charge: quem morre é o PLAYER (respeita invulnerabilidade de outras fontes)
             if (playerHealth != null) playerHealth.Kill(hit.gameObject);
         }
+        
+
     }
 
     // Getters públicos

@@ -7570,6 +7570,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8300000, guid: 0772c6bf8ff524b47a79334cd1a194d3, type: 3}
     - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
+      propertyPath: partycleSystem
+      value: 
+      objectReference: {fileID: 5425129432415322447, guid: 8c426b5f43bd0ce4195f2412309d2587, type: 3}
+    - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: sliderFillImage
       value: 
       objectReference: {fileID: 1498632638}
