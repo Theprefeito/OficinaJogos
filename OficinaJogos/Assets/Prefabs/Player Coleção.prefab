@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: 2907743704549546483}
   - component: {fileID: 358297084794918435}
   - component: {fileID: 2623501970933783067}
+  - component: {fileID: 743764022051790065}
   - component: {fileID: 7116457358533909484}
   - component: {fileID: 1457629812442795544}
   - component: {fileID: 155772774530839640}
@@ -127,7 +128,7 @@ MonoBehaviour:
   sideFlipJumpForce: 11
   sideFlipBackwardForce: 5
   gravity: 20
-  jumpClip: {fileID: 0}
+  jumpClip: {fileID: 8300000, guid: 97330cc4855e3434b8a52248a071d990, type: 3}
   bufferDistance: 0.25
   coyoteDuration: 0.3
 --- !u!114 &1679785275256778596
@@ -295,16 +296,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player_Charge
   maxPullDistance: 300
   maxChargeForce: 50
-  deathEnemyClip: {fileID: 0}
-  runSound: {fileID: 0}
-  chargeSound: {fileID: 0}
+  deathEnemyClip: {fileID: 8300000, guid: 0772c6bf8ff524b47a79334cd1a194d3, type: 3}
+  runSound: {fileID: 8300000, guid: 09c3c5c028088fe45a6e528638fcf0cf, type: 3}
+  chargeSound: {fileID: 8300000, guid: cfc121baf6e32024395e42a78877535b, type: 3}
   arrancadaDeceleration: 30
   destructibleTag: Destructible
   chargeSlider: {fileID: 0}
   sliderFillImage: {fileID: 0}
   isCharging: 0
   dontInCharger: 0
-  partycleSystem: {fileID: 0}
+  partycleSystem: {fileID: 5425129432415322447, guid: 8c426b5f43bd0ce4195f2412309d2587, type: 3}
 --- !u!114 &2907743704549546483
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -336,8 +337,8 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.4041338
-  m_Height: 1
+  m_Radius: 0.43
+  m_Height: 1.32
   m_Direction: 1
   m_Center: {x: 0.0958662, y: 0, z: 0}
 --- !u!114 &2623501970933783067
@@ -353,11 +354,108 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDash
   cameraTransform: {fileID: 0}
-  dashSound: {fileID: 0}
+  dashSound: {fileID: 8300000, guid: 592e240c008d766489f73bf5053bcbf2, type: 3}
   dashSpeed: 25
   dashDuration: 0.2
   dashCooldown: 1
   canDash: 1
+--- !u!82 &743764022051790065
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1704759327931775383}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!114 &7116457358533909484
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -518,8 +616,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2833334615566769443}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.18243726, y: 0.0000000024453073, z: -4.5372964e-10, w: 0.98321754}
-  m_LocalPosition: {x: 3.8357887, y: 2.8981228, z: -7.801234}
+  m_LocalRotation: {x: -0.00158317, y: 0.9831806, z: -0.18243028, w: -0.008532257}
+  m_LocalPosition: {x: 3.9146802, y: 2.898123, z: 1.2897525}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -747,7 +845,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca7de3aefa901374ba29464584a3109a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineDecollider
-  CameraRadius: 0.4
+  CameraRadius: 0.45
   Decollision:
     Enabled: 1
     ObstacleLayers:
@@ -756,7 +854,7 @@ MonoBehaviour:
     UseFollowTarget:
       Enabled: 0
       YOffset: 0
-    Damping: 0.5
+    Damping: 0.1
     SmoothingTime: 0.1
   TerrainResolution:
     Enabled: 0
@@ -789,15 +887,15 @@ MonoBehaviour:
     Enabled: 1
     DistanceLimit: 0
     MinimumOcclusionTime: 0
-    CameraRadius: 0.4
+    CameraRadius: 0.45
     UseFollowTarget:
       Enabled: 0
       YOffset: 0
     Strategy: 0
     MaximumEffort: 4
-    SmoothingTime: 0
-    Damping: 0.4
-    DampingWhenOccluded: 0.2
+    SmoothingTime: 0.1
+    Damping: 0.2
+    DampingWhenOccluded: 0.1
   ShotQualityEvaluation:
     Enabled: 1
     OptimalDistance: 10
@@ -951,6 +1049,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 5ffc3a4b90d854a4fac8b9b66bfe9f3c, type: 3}
       propertyPath: m_Name
       value: PolumModel3D
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5ffc3a4b90d854a4fac8b9b66bfe9f3c, type: 3}
+      propertyPath: m_TagString
+      value: AnimPlayer
       objectReference: {fileID: 0}
     - target: {fileID: 5866666021909216657, guid: 5ffc3a4b90d854a4fac8b9b66bfe9f3c, type: 3}
       propertyPath: m_Controller

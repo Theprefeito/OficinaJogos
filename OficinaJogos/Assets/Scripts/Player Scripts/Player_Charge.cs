@@ -251,6 +251,7 @@ public class Player_Charge : MonoBehaviour
         if (isCharging && hit.gameObject.CompareTag(destructibleTag))
         {
             audioSource.PlayOneShot(deathEnemyClip); // Toca o som de destruição
+            CameraShakeManager.Instance.TremerCam(impulseSource);
             Instantiate(partycleSystem, hit.transform.position, Quaternion.identity); 
             Destroy(hit.gameObject);
            

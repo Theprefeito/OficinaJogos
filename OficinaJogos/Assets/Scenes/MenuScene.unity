@@ -7901,6 +7901,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameManager
       objectReference: {fileID: 0}
+    - target: {fileID: 4967614342017752491, guid: 4a2b7a2c649834b4d9ceca90d5c0abdc, type: 3}
+      propertyPath: resettableScenes.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4967614342017752491, guid: 4a2b7a2c649834b4d9ceca90d5c0abdc, type: 3}
+      propertyPath: 'resettableScenes.Array.data[2]'
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 7958583138976778901, guid: 4a2b7a2c649834b4d9ceca90d5c0abdc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 35.83831
