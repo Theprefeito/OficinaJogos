@@ -6,6 +6,7 @@ public class EnemyBullet : MonoBehaviour
     [SerializeField] private float speed = 20f;
     [SerializeField] private int damage = 1;
     [SerializeField] private float lifeTime = 5f;
+   
 
     private Rigidbody rb;
 
@@ -23,10 +24,22 @@ public class EnemyBullet : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (!other.CompareTag("Player")) return;
+        if (!other.CompareTag("Player"))
+        {
+            int layerOutroObjeto = other.gameObject.layer;
 
-        // A vida pode estar no objeto pai do collider que foi atingido
-        PlayerHealth health = other.GetComponentInParent<PlayerHealth>();
+            if (layerOutroObjeto == LayerMask.NameToLayer("Wall"))
+            {
+                Destroy(gameObject);
+            }
+            else
+            {
+                return;
+            }
+        }
+
+            // A vida pode estar no objeto pai do collider que foi atingido
+            PlayerHealth health = other.GetComponentInParent<PlayerHealth>();
 
         // Se o player estiver invulnerável (ex.: Charge), o TakeDamage bloqueia sozinho
         if (health != null)
