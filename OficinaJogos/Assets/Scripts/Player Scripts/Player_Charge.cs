@@ -17,8 +17,8 @@ public class Player_Charge : MonoBehaviour
 
     [Header("Configurações da Arrancada")]
     public float arrancadaDeceleration = 30f;
-    [Tooltip("Tag dos objetos que podem ser destruídos durante o Charge")]
-    public string destructibleTag = "Destructible";
+    public string destructibleTag = "Destructible";   
+    public string deadlyTag = "Mortal";
 
     [Header("Ui")]
     public Slider chargeSlider;
@@ -46,12 +46,8 @@ public class Player_Charge : MonoBehaviour
 
     // Outros scripts do player
     private PlayerDash playerdash;
-    [Header ("CameraShake")] 
-    private CinemachineImpulseSource impulseSource;
 
-    [Header("PartycleSystem")]
-    
-    [SerializeField] private GameObject partycleSystem;
+    private CinemachineImpulseSource impulseSource;
 
     void Start()
     {
@@ -247,19 +243,23 @@ public class Player_Charge : MonoBehaviour
     // Chamado automaticamente pela Unity quando o CharacterController colide com algo durante o Move()
     private void OnControllerColliderHit(ControllerColliderHit hit)
     {
+        // Perigos fatais (espinhos etc.): matam na hora, mesmo durante o Charge (ignora a invulnerabilidade)
+        if (hit.gameObject.CompareTag(deadlyTag))
+        {
+            if (playerHealth != null) playerHealth.ForceKill();
+            return;
+        }
+
         // Colisão com Objetos Destruíveis no Charge
         if (isCharging && hit.gameObject.CompareTag(destructibleTag))
         {
             audioSource.PlayOneShot(deathEnemyClip); // Toca o som de destruição
-            CameraShakeManager.Instance.TremerCam(impulseSource);
-            Instantiate(partycleSystem, hit.transform.position, Quaternion.identity); 
             Destroy(hit.gameObject);
-           
         }
 
         // Colisão com Inimigos
         if (!hit.gameObject.CompareTag("Enemy")) return;
-        
+
         // O shake é só efeito visual: se não existir CameraShakeManager na cena, não pode travar a lógica de morte
         if (CameraShakeManager.Instance != null)
         {
@@ -270,7 +270,6 @@ public class Player_Charge : MonoBehaviour
         {
             // Em Charge: quem morre é o INIMIGO
             audioSource.PlayOneShot(deathEnemyClip); // Toca o som de destruição
-            Instantiate(partycleSystem, hit.transform.position, Quaternion.identity); 
 
             KeyEnemy keyEnemy = hit.gameObject.GetComponent<KeyEnemy>();
 
@@ -288,8 +287,6 @@ public class Player_Charge : MonoBehaviour
             // Fora do Charge: quem morre é o PLAYER (respeita invulnerabilidade de outras fontes)
             if (playerHealth != null) playerHealth.Kill(hit.gameObject);
         }
-        
-
     }
 
     // Getters públicos
