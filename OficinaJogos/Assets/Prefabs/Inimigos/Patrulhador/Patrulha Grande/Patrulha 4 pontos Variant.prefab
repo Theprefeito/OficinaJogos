@@ -96,6 +96,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Patrulha 4 pontos Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 8346847016915966435, guid: bb6cf844ee7a150478c0466d559dedd7, type: 3}
+      propertyPath: m_TagString
+      value: Mortal
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

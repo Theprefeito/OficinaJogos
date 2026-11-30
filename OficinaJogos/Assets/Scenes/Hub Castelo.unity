@@ -7296,6 +7296,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1704759327931775383, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       insertIndex: 10
       addedObject: {fileID: 6473134113679531924}
+    - targetCorrespondingSourceObject: {fileID: 1704759327931775383, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6473134113679531926}
   m_SourcePrefab: {fileID: 100100000, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
 --- !u!1 &6473134113679531923 stripped
 GameObject:
@@ -7399,6 +7402,25 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!4 &6473134113679531925 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6380342484820205868, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
+  m_PrefabInstance: {fileID: 6473134113679531922}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6473134113679531926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6473134113679531923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26efae03dc706ff4d9133e719d226f84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerGoldenEffect
+  goldMaterial: {fileID: 2100000, guid: 8867d82ea5dee8c4182ffded3b1a5bf2, type: 2}
+  modelRoot: {fileID: 6473134113679531925}
 --- !u!1001 &7472709741174506257
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -10,7 +10,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1190347446110768494, guid: 0506ee61215af6e4bbd74ed6f133b8e5, type: 3}
       propertyPath: m_Name
-      value: "EnemyPatrol Cole\xE7\xE3o Variant"
+      value: Patrulha 3 pontos
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190347446110768494, guid: 0506ee61215af6e4bbd74ed6f133b8e5, type: 3}
+      propertyPath: m_TagString
+      value: Mortal
       objectReference: {fileID: 0}
     - target: {fileID: 1645163328501075265, guid: 0506ee61215af6e4bbd74ed6f133b8e5, type: 3}
       propertyPath: m_Enabled

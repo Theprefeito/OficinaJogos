@@ -30,6 +30,8 @@ public class PlayerHealth : MonoBehaviour
     public event Action Died;
     /// <summary>Tentou tomar dano mas estava invulnerável (bom para som/efeito de "defendeu").</summary>
     public event Action<GameObject> DamageBlocked;
+    /// <summary>true = ficou invulnerável, false = voltou a ser vulnerável (bom para efeitos visuais).</summary>
+    public event Action<bool> InvulnerabilityChanged;
 
     // Cada script que quiser deixar o player invulnerável se registra como "fonte".
     // Assim, Charge, Dash, cutscene etc. não se atrapalham entre si.
@@ -41,8 +43,21 @@ public class PlayerHealth : MonoBehaviour
     }
 
     // ---------- Invulnerabilidade ----------
-    public void AddInvulnerability(object source) => invulnerabilitySources.Add(source);
-    public void RemoveInvulnerability(object source) => invulnerabilitySources.Remove(source);
+    public void AddInvulnerability(object source)
+    {
+        bool wasInvulnerable = IsInvulnerable;
+        invulnerabilitySources.Add(source);
+
+        if (!wasInvulnerable && IsInvulnerable) InvulnerabilityChanged?.Invoke(true);
+    }
+
+    public void RemoveInvulnerability(object source)
+    {
+        bool wasInvulnerable = IsInvulnerable;
+        invulnerabilitySources.Remove(source);
+
+        if (wasInvulnerable && !IsInvulnerable) InvulnerabilityChanged?.Invoke(false);
+    }
 
     // ---------- Dano / Cura ----------
     /// <summary>Retorna true se o dano foi aplicado.</summary>
@@ -86,9 +101,13 @@ public class PlayerHealth : MonoBehaviour
     /// <summary>Útil para respawn/reiniciar fase.</summary>
     public void ResetHealth()
     {
+        bool wasInvulnerable = IsInvulnerable;
+
         IsDead = false;
         CurrentHealth = maxHealth;
         invulnerabilitySources.Clear();
+
+        if (wasInvulnerable) InvulnerabilityChanged?.Invoke(false);
     }
 
     private void Die()
