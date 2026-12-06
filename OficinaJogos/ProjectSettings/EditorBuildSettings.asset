@@ -21,4 +21,7 @@ EditorBuildSettings:
     path: Assets/Scenes/MenuVIctory.unity
     guid: df037c87a8bc595458194e44b3127cb5
   m_configObjects:
+    com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: b4d1db97a26db5d41b8ce1c6a8a3af74, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 2fdc77565b8d8a24ea206370d582de3a, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 2982bf3506a535d409b2d8d2c79d3566, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
