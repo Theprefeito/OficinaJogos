@@ -45,7 +45,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81c4c0cbeb88104429f89b1e92884bff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  resetSound: {fileID: 8300000, guid: 62f0e6fb65e066147b30d7c56fb7f8d3, type: 3}
+  resetSound: {fileID: 8300000, guid: fd2d2ce9dd6013e4d8f288e54349fe9d, type: 3}
+  resetDelay: 1
+  resettableScenes: 0100000002000000
 --- !u!82 &-6272721382581060826
 AudioSource:
   m_ObjectHideFlags: 0

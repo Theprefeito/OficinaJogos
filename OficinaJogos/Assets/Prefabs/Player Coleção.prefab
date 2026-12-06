@@ -128,7 +128,7 @@ MonoBehaviour:
   sideFlipJumpForce: 11
   sideFlipBackwardForce: 5
   gravity: 20
-  jumpClip: {fileID: 8300000, guid: 97330cc4855e3434b8a52248a071d990, type: 3}
+  jumpClip: {fileID: 8300000, guid: da2eb7df15cc8fb4cb9c938c1175e6f9, type: 3}
   bufferDistance: 0.25
   coyoteDuration: 0.3
 --- !u!114 &1679785275256778596
@@ -296,16 +296,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player_Charge
   maxPullDistance: 300
   maxChargeForce: 50
-  deathEnemyClip: {fileID: 8300000, guid: 0772c6bf8ff524b47a79334cd1a194d3, type: 3}
-  runSound: {fileID: 8300000, guid: 09c3c5c028088fe45a6e528638fcf0cf, type: 3}
-  chargeSound: {fileID: 8300000, guid: cfc121baf6e32024395e42a78877535b, type: 3}
+  deathEnemyClip: {fileID: 8300000, guid: addc24ffbd1b0ef429c2c097bf56f0e7, type: 3}
+  runSound: {fileID: 8300000, guid: 389df451d2d5bbb4cae3125c96d05dad, type: 3}
+  chargeSound: {fileID: 0}
   arrancadaDeceleration: 30
   destructibleTag: Destructible
+  deadlyTag: Mortal
   chargeSlider: {fileID: 0}
   sliderFillImage: {fileID: 0}
   isCharging: 0
   dontInCharger: 0
-  partycleSystem: {fileID: 5425129432415322447, guid: 8c426b5f43bd0ce4195f2412309d2587, type: 3}
 --- !u!114 &2907743704549546483
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -354,7 +354,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDash
   cameraTransform: {fileID: 0}
-  dashSound: {fileID: 8300000, guid: 592e240c008d766489f73bf5053bcbf2, type: 3}
+  dashSound: {fileID: 8300000, guid: be687a085ae10864395268afd5965bdf, type: 3}
   dashSpeed: 25
   dashDuration: 0.2
   dashCooldown: 1
@@ -616,8 +616,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2833334615566769443}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.00158317, y: 0.9831806, z: -0.18243028, w: -0.008532257}
-  m_LocalPosition: {x: 3.9146802, y: 2.898123, z: 1.2897525}
+  m_LocalRotation: {x: 0.18243727, y: -0.00000003417873, z: 0.0000000063419057, w: 0.98321754}
+  m_LocalPosition: {x: 3.8357887, y: 2.8981228, z: -7.801234}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

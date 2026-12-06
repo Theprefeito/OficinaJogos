@@ -216,9 +216,9 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.toonshader": {
-      "version": "file:C:/Users/iansa/Downloads/com.unity.toonshader-master/com.unity.toonshader-master/com.unity.toonshader",
+      "version": "file:com.unity.toonshader",
       "depth": 0,
-      "source": "local",
+      "source": "embedded",
       "dependencies": {
         "com.unity.film-internal-utilities": "0.20.0-preview",
         "com.unity.render-pipelines.core": "17.0.3"
