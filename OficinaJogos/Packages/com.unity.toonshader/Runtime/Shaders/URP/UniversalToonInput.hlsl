@@ -1,6 +1,7 @@
 #ifndef UNIVERSAL_TOON_INPUT_INCLUDED
 #define UNIVERSAL_TOON_INPUT_INCLUDED
 
+
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
 #include "Packages/com.unity.render-pipelines.core/ShaderLibrary/CommonMaterial.hlsl"
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/SurfaceInput.hlsl"
@@ -8,6 +9,11 @@
 #define fixed  half
 #define fixed3 half3
 #define fixed4 half4
+
+#ifndef TOON_SURFACE_TYPE_FIX
+#define TOON_SURFACE_TYPE_FIX
+inline bool IsSurfaceTypeTransparent() { return false; }
+#endif
 
 CBUFFER_START(UnityPerMaterial)
 float _utsTechnique;
