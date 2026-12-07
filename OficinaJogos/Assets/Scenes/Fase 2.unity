@@ -1468,6 +1468,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 180.002
       objectReference: {fileID: 0}
+    - target: {fileID: 2314852634519282881, guid: 011b6432292374247b011cb414285069, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d5e0a54bd1223c7429df08f95334a102, type: 2}
     - target: {fileID: 4471048629558550126, guid: 011b6432292374247b011cb414285069, type: 3}
       propertyPath: m_Name
       value: Cube (5)
@@ -1667,7 +1671,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 684b2e93f4663c544b0ec20ebc336316, type: 2}
+  - {fileID: 2100000, guid: f05ccffd7e16c87418b6e1c88d8d37bc, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4200,7 +4204,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 684b2e93f4663c544b0ec20ebc336316, type: 2}
+  - {fileID: 2100000, guid: f05ccffd7e16c87418b6e1c88d8d37bc, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8207,6 +8211,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 179.996
       objectReference: {fileID: 0}
+    - target: {fileID: 2314852634519282881, guid: 011b6432292374247b011cb414285069, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d5e0a54bd1223c7429df08f95334a102, type: 2}
     - target: {fileID: 4471048629558550126, guid: 011b6432292374247b011cb414285069, type: 3}
       propertyPath: m_Name
       value: Cube (4)
@@ -8521,7 +8529,7 @@ PrefabInstance:
     - target: {fileID: -4683669308469848369, guid: b7abfc7d51215764dab291101082e2d0, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 684b2e93f4663c544b0ec20ebc336316, type: 2}
+      objectReference: {fileID: 2100000, guid: d5e0a54bd1223c7429df08f95334a102, type: 2}
     - target: {fileID: -1461304994638716399, guid: b7abfc7d51215764dab291101082e2d0, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -10967,7 +10975,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 684b2e93f4663c544b0ec20ebc336316, type: 2}
+  - {fileID: 2100000, guid: d5e0a54bd1223c7429df08f95334a102, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11998,7 +12006,7 @@ PrefabInstance:
     - target: {fileID: -4683669308469848369, guid: b7abfc7d51215764dab291101082e2d0, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 684b2e93f4663c544b0ec20ebc336316, type: 2}
+      objectReference: {fileID: 2100000, guid: f05ccffd7e16c87418b6e1c88d8d37bc, type: 2}
     - target: {fileID: 919132149155446097, guid: b7abfc7d51215764dab291101082e2d0, type: 3}
       propertyPath: m_Name
       value: door
@@ -17929,6 +17937,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
+    - target: {fileID: 2314852634519282881, guid: 011b6432292374247b011cb414285069, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d5e0a54bd1223c7429df08f95334a102, type: 2}
     - target: {fileID: 4471048629558550126, guid: 011b6432292374247b011cb414285069, type: 3}
       propertyPath: m_Name
       value: Cube (4)
@@ -18076,6 +18088,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Trono
       objectReference: {fileID: 0}
+    - target: {fileID: 4614390796183647542, guid: 9bb100756bfefa8419ff443983246a63, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 36fa764a5aa0e97489a70b68696d7015, type: 2}
     - target: {fileID: 5119026103968201181, guid: 9bb100756bfefa8419ff443983246a63, type: 3}
       propertyPath: m_LocalPosition.x
       value: -41.71
