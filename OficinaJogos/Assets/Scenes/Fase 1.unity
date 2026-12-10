@@ -4539,7 +4539,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5525695580258397652, guid: 7d3d02de331cc6d42ad53933a988f0c8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -44.65
+      value: -46.06
       objectReference: {fileID: 0}
     - target: {fileID: 5525695580258397652, guid: 7d3d02de331cc6d42ad53933a988f0c8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4580,7 +4580,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2788148783487315399, guid: 7d3d02de331cc6d42ad53933a988f0c8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 332454911}
   m_SourcePrefab: {fileID: 100100000, guid: 7d3d02de331cc6d42ad53933a988f0c8, type: 3}
 --- !u!1001 &302911083
 PrefabInstance:
@@ -5236,6 +5239,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eec3f8fa92bcad4781d7e70da012ac6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Stopsong
+--- !u!1 &332454910 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2788148783487315399, guid: 7d3d02de331cc6d42ad53933a988f0c8, type: 3}
+  m_PrefabInstance: {fileID: 302617512}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &332454911
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332454910}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4.3823, y: 22.632545, z: 3.2321694}
+  m_Center: {x: -0.8213124, y: 10.316273, z: 0}
 --- !u!4 &334177384 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4747664574135393356, guid: 1b469bd35186c1d46aa8eda6db3256b9, type: 3}
