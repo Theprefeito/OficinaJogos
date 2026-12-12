@@ -8239,6 +8239,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8300000, guid: cfc121baf6e32024395e42a78877535b, type: 3}
     - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
+      propertyPath: chargeAction
+      value: 
+      objectReference: {fileID: 9131900800860828889, guid: 062667e319e1f4a4ea93d802e8539ca3, type: 3}
+    - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: chargeSlider
       value: 
       objectReference: {fileID: 920038819}
@@ -8254,6 +8258,14 @@ PrefabInstance:
       propertyPath: sliderFillImage
       value: 
       objectReference: {fileID: 1457823759}
+    - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
+      propertyPath: chargeIncreaseSpeed
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
+      propertyPath: chargeMovementAction
+      value: 
+      objectReference: {fileID: 8587944448965994466, guid: 062667e319e1f4a4ea93d802e8539ca3, type: 3}
     - target: {fileID: 6034919174893665174, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_TagString
       value: AnimPlayer

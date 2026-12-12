@@ -63,7 +63,7 @@ public class CannonEnemy : MonoBehaviour
         if (!other.CompareTag("Player")) return;
 
         PlayerHealth health = other.GetComponentInParent<PlayerHealth>();
-        if (health != null && health.IsDead) return; // não mira em player morto
+        if (health != null && health.IsDead) return; // nï¿½o mira em player morto
 
         // Se o player voltou antes dos 3s, cancela o "esquecer"
         if (forgetCoroutine != null)
@@ -88,7 +88,7 @@ public class CannonEnemy : MonoBehaviour
         forgetCoroutine = StartCoroutine(ForgetPlayer());
     }
 
-    // ---------- Integração com a vida do player ----------
+    // ---------- Integraï¿½ï¿½o com a vida do player ----------
     private void SubscribeToPlayer(PlayerHealth health)
     {
         if (health == playerHealth) return;

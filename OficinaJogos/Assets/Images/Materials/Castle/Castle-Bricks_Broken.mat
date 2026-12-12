@@ -236,11 +236,11 @@ Material:
     m_Ints:
     - _ToonMaterialVersion: 0
     m_Floats:
-    - _1st2nd_Shades_Feather: 0.0001
+    - _1st2nd_Shades_Feather: 0.055
     - _1st_ShadeColor_Feather: 0.0001
-    - _1st_ShadeColor_Step: 0.571
-    - _2nd_ShadeColor_Feather: 0.0001
-    - _2nd_ShadeColor_Step: 0.355
+    - _1st_ShadeColor_Step: 0.276
+    - _2nd_ShadeColor_Feather: 0.055
+    - _2nd_ShadeColor_Step: 0.284
     - _AORemapMax: 1
     - _AORemapMin: 0
     - _ARSampler_AlphaOn: 0
@@ -269,7 +269,7 @@ Material:
     - _AutoRenderQueue: 1
     - _BaseColorOverridden: 0
     - _BaseColorVisible: 1
-    - _BaseColor_Step: 0.571
+    - _BaseColor_Step: 0.276
     - _BaseShade_Feather: 0.0001
     - _Base_Speed: 0
     - _Blend: 0
@@ -406,7 +406,7 @@ Material:
     - _SecondShadeOverridden: 0
     - _SecondShadeVisible: 1
     - _Set_SystemShadowsToBase: 1
-    - _ShadeColor_Step: 0.355
+    - _ShadeColor_Step: 0.284
     - _Smoothness: 0
     - _SmoothnessRemapMax: 1
     - _SmoothnessRemapMin: 0
@@ -434,7 +434,7 @@ Material:
     - _StepOffset: 0
     - _SubsurfaceMask: 1
     - _Surface: 0
-    - _SystemShadowsToLightColor: 0.491
+    - _SystemShadowsToLightColor: 0.11
     - _TexWorldScale: 1
     - _TexWorldScaleEmissive: 1
     - _Thickness: 1
@@ -450,7 +450,7 @@ Material:
     - _Tweak_MatcapMaskLevel: 0
     - _Tweak_RimLightMaskLevel: 0
     - _Tweak_ShadingGradeMapLevel: 0
-    - _Tweak_SystemShadowsLevel: -0.022
+    - _Tweak_SystemShadowsLevel: -0.5
     - _Tweak_transparency: 1
     - _UVDetail: 0
     - _Unlit_Intensity: 0

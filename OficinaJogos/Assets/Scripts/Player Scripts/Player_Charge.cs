@@ -5,6 +5,14 @@ using UnityEngine.UI;
 
 public class Player_Charge : MonoBehaviour
 {
+    [Header("Input System")]
+    [SerializeField] private InputActionReference chargeAction;
+    [SerializeField] private InputActionReference chargeMovementAction;
+
+    [Header("Charge pelo Analógico")]
+    public float chargeIncreaseSpeed = 0.5f;
+    private bool isGamepadCharging;
+
     [Header("Configurações do Charge")]
     public float maxPullDistance = 300f;
     public float maxChargeForce = 50f;
@@ -61,54 +69,79 @@ public class Player_Charge : MonoBehaviour
         playerdash = GetComponent<PlayerDash>();
 
         impulseSource = GetComponent<CinemachineImpulseSource>();
+
+        if (chargeSlider != null)
+        {
+            chargeSlider.minValue = 0f;
+            chargeSlider.maxValue = 1f;
+            chargeSlider.value = 0f;
+        }
     }
 
     void Update()
-    {
-        HandleChargeInput(); // Botões do charge
-        FillChangeColor();   // Atualiza a cor do slider
+        {
+        FillChangeColor();
+
+        if (isHoldingCharge)
+        {
+            if (isGamepadCharging)
+            {
+                UpdateChargeFromStick();
+            }
+            else if (Mouse.current != null)
+            {
+                UpdateCharge(Mouse.current.position.ReadValue());
+
+                if (chargeSlider != null)
+                    chargeSlider.value = currentChargePercent;
+            }
+
+            dontInCharger = false;
+        }
+        else
+        {
+            dontInCharger = true;
+
+            if (chargeSlider != null)
+                chargeSlider.value = 0f;
+        }
 
         if (isCharging)
         {
             UpdateArrancadaMovement();
         }
+    }
 
-        if (isHoldingCharge)
+    private void OnChargeStarted(InputAction.CallbackContext context)
+    {
+        if (isCharging) return;
+
+        if (animPlayer.currentState != Player_AnimatorController.AnimState.Jump)
         {
-            dontInCharger = false; // Acoplamento 1
-            chargeSlider.value = currentChargeForce;
-        }
-        else
-        {
-            dontInCharger = true; // Acoplamento 1
-            chargeSlider.value = 0f;
+            isGamepadCharging = context.control.device is Gamepad;
+
+            if (!isGamepadCharging)
+            {
+                audioSource.PlayOneShot(chargeSound);
+            }
+
+            Vector2 startPosition = Vector2.zero;
+
+            if (!isGamepadCharging && Mouse.current != null)
+            {
+                startPosition = Mouse.current.position.ReadValue();
+            }
+
+            StartCharge(startPosition);
         }
     }
 
-    private void HandleChargeInput()
+    private void OnChargeCanceled(InputAction.CallbackContext context)
     {
-        var mouse = Mouse.current;
-        if (mouse == null || isCharging) return;
+        if (!isHoldingCharge) return;
 
-        // Quando o botão esquerdo do mouse é pressionado, inicia o Charge
-        if (mouse.leftButton.wasPressedThisFrame && animPlayer.currentState != Player_AnimatorController.AnimState.Jump)
-        {
-            audioSource.PlayOneShot(chargeSound); // Toca o som de carregamento
-            StartCharge(mouse.position.ReadValue());
-        }
-
-        // Seta o valor com base na puxada do mouse
-        if (isHoldingCharge && mouse.leftButton.isPressed)
-        {
-            UpdateCharge(mouse.position.ReadValue());
-        }
-
-        // Ao soltar realiza a arrancada
-        if (isHoldingCharge && mouse.leftButton.wasReleasedThisFrame)
-        {
-            audioSource.Stop(); // Para o som de carregamento
-            ReleaseCharge();
-        }
+        audioSource.Stop();
+        ReleaseCharge();
     }
 
     private void StartCharge(Vector2 mousePos)
@@ -146,6 +179,7 @@ public class Player_Charge : MonoBehaviour
 
     private void ReleaseCharge()
     {
+        isGamepadCharging = false;
         isHoldingCharge = false;
 
         // Trava o mouse de volta para o controle da câmera
@@ -185,6 +219,33 @@ public class Player_Charge : MonoBehaviour
         }
     }
 
+    private void UpdateChargeFromStick()
+    {
+        // Lê a inclinação vertical do analógico
+        float stickY = chargeMovementAction.action.ReadValue<float>();
+
+        // Acumula ou reduz a carga conforme a direção
+        currentChargePercent += stickY * chargeIncreaseSpeed * Time.deltaTime;
+
+        // Limita o percentual entre 0 e 100%
+        currentChargePercent = Mathf.Clamp01(currentChargePercent);
+
+        // Converte o percentual em força
+        currentChargeForce = currentChargePercent * maxChargeForce;
+
+        // Atualiza o Slider
+        if (chargeSlider != null)
+        {
+            chargeSlider.value = currentChargePercent;
+        }
+
+        Debug.Log(
+            $"Analógico: {stickY:F2} | " +
+            $"Carga: {currentChargePercent * 100:F1}% | " +
+            $"Força: {currentChargeForce:F2}"
+        );
+    }
+    
     private void UpdateArrancadaMovement()
     {
         // Reduz a velocidade da arrancada gradualmente
@@ -239,6 +300,24 @@ public class Player_Charge : MonoBehaviour
             sliderFillImage.color = Color.Lerp(Color.green, Color.red, currentChargePercent);
         }
     }
+
+    private void OnEnable()
+{
+    chargeAction.action.started += OnChargeStarted;
+    chargeAction.action.canceled += OnChargeCanceled;
+    chargeMovementAction.action.Enable();
+
+    chargeAction.action.Enable();
+}
+
+private void OnDisable()
+{
+    chargeAction.action.started -= OnChargeStarted;
+    chargeAction.action.canceled -= OnChargeCanceled;
+    chargeMovementAction.action.Disable();
+
+    chargeAction.action.Disable();
+}
 
     // Chamado automaticamente pela Unity quando o CharacterController colide com algo durante o Move()
     private void OnControllerColliderHit(ControllerColliderHit hit)
