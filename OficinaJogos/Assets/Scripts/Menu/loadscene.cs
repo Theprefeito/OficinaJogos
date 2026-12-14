@@ -12,13 +12,13 @@ public class LoadScene : MonoBehaviour
     [Header ("Numero da cena")] 
   
     public int sceneName;
-   
-    public void Load()
+    
+    public void OnClickPlay()
     {
-       GameManager.Instance.CarregarCena(sceneName);
+        LoadingScreenManager.Instance.SwitchToScene(sceneName);
 
     }
-
+    
     public void EntrarSettings()
     {
         panelPrincipal.SetActive(false);
@@ -42,5 +42,15 @@ public class LoadScene : MonoBehaviour
     {
        panelPrincipal.SetActive(true);
        panelCreditos.SetActive(false);
+    }
+
+    
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Player"))
+        {
+            Debug.Log("bateu"); 
+            LoadingScreenManager.Instance.SwitchToScene(sceneName);
+        }
     }
 }

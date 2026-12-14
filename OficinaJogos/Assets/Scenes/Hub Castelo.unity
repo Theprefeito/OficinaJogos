@@ -3672,7 +3672,7 @@ PrefabInstance:
       addedObject: {fileID: 939715226}
     - targetCorrespondingSourceObject: {fileID: 8416272007918961125, guid: b7abfc7d51215764dab291101082e2d0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 939715225}
+      addedObject: {fileID: 939715227}
   m_SourcePrefab: {fileID: 100100000, guid: b7abfc7d51215764dab291101082e2d0, type: 3}
 --- !u!1001 &812751346
 PrefabInstance:
@@ -4122,19 +4122,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1550514412580984892, guid: b7abfc7d51215764dab291101082e2d0, type: 3}
---- !u!114 &939715225
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 939715220}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb90872ab37066c4f82b9b9e43582b36, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneLoadTest
-  sceneName: 3
 --- !u!65 &939715226
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4156,6 +4143,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.10536074, y: 0.019999998, z: 0.019999998}
   m_Center: {x: 0.038553026, y: 1.6049862e-16, z: 0.0000000015327121}
+--- !u!114 &939715227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 939715220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0edea81dddccbda4b8d01a873f3fe88b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LoadScene
+  panelPrincipal: {fileID: 0}
+  panelSettings: {fileID: 0}
+  panelCreditos: {fileID: 0}
+  sceneName: 3
 --- !u!1 &947280279
 GameObject:
   m_ObjectHideFlags: 0
@@ -8237,7 +8240,7 @@ PrefabInstance:
     - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: chargeSound
       value: 
-      objectReference: {fileID: 8300000, guid: cfc121baf6e32024395e42a78877535b, type: 3}
+      objectReference: {fileID: 8300000, guid: 389df451d2d5bbb4cae3125c96d05dad, type: 3}
     - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: chargeAction
       value: 

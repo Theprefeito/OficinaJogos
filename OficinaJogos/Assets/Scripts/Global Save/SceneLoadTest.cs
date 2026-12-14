@@ -20,13 +20,5 @@ public class SceneLoadTest : MonoBehaviour
     
 
 
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.gameObject.CompareTag("Player"))
-        {
-            Debug.Log("bateu"); 
-            GameManager.Instance.CarregarCena(sceneName);
-        }
-    }
 }
 

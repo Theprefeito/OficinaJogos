@@ -1955,7 +1955,7 @@ Transform:
   m_GameObject: {fileID: 131898811}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.9999624, z: -0, w: -0.008677893}
-  m_LocalPosition: {x: -57.1, y: 7.52, z: 129}
+  m_LocalPosition: {x: -56.8, y: 7.49, z: 129.54}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5047,7 +5047,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0015831736, y: 0.9831805, z: -0.18243042, w: -0.008532271}
+  m_LocalRotation: {x: -0.0015831757, y: 0.9831805, z: -0.18243036, w: -0.008532285}
   m_LocalPosition: {x: -0.17318743, y: -1.827877, z: 4.1698256}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -21532,26 +21532,13 @@ PrefabInstance:
       addedObject: {fileID: 1516615168}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8ce49b9200e2bae4ca410f5f782a9f61, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1516615167}
+      addedObject: {fileID: 1516615169}
   m_SourcePrefab: {fileID: 100100000, guid: 8ce49b9200e2bae4ca410f5f782a9f61, type: 3}
 --- !u!1 &1516615166 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 8ce49b9200e2bae4ca410f5f782a9f61, type: 3}
   m_PrefabInstance: {fileID: 1516615165}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1516615167
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1516615166}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb90872ab37066c4f82b9b9e43582b36, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneLoadTest
-  sceneName: 2
 --- !u!65 &1516615168
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -21573,6 +21560,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.06760055, y: 0.17956665, z: 0.061957538}
   m_Center: {x: 0.020242698, y: -0.00000012175286, z: 0.0029893555}
+--- !u!114 &1516615169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1516615166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0edea81dddccbda4b8d01a873f3fe88b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LoadScene
+  panelPrincipal: {fileID: 0}
+  panelSettings: {fileID: 0}
+  panelCreditos: {fileID: 0}
+  sceneName: 2
 --- !u!1001 &1521603192
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30547,19 +30550,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.008532271
+      value: -0.008532286
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.0015831732
+      value: -0.0015831753
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.9831805
+      value: 0.9831806
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.18243037
+      value: -0.18243028
       objectReference: {fileID: 0}
     - target: {fileID: 8748587947139336599, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: cameraTransform
