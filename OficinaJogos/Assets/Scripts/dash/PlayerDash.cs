@@ -8,6 +8,9 @@ public class PlayerDash : MonoBehaviour
     [SerializeField] private Transform cameraTransform;
     public AudioClip dashSound;
     private AudioSource audioSource;
+    private MeshTrailEffect meshTrail;
+    private bool wasGrounded;
+    private bool groundStateInitialized = false;
 
     [Header("Configurações do Dash")]
     [SerializeField] private float dashSpeed = 25f;
@@ -31,6 +34,8 @@ public class PlayerDash : MonoBehaviour
     {
         controller = GetComponent<CharacterController>();
         audioSource = GetComponent<AudioSource>();
+
+        meshTrail = GetComponent<MeshTrailEffect>();
         
         playerCharge = GetComponent<Player_Charge>();
         
@@ -47,6 +52,29 @@ public class PlayerDash : MonoBehaviour
         
         
         
+    }
+    private void Update()
+    {
+        if (controller == null) return;
+
+        bool isGrounded = controller.isGrounded;
+
+        // Inicializa o estado do chão
+        if (!groundStateInitialized)
+        {
+            wasGrounded = isGrounded;
+            groundStateInitialized = true;
+            return;
+        }
+
+        // Detecta quando o jogador acabou de tocar o chão
+        if (isGrounded && !wasGrounded)
+        {
+            canDash = true;
+            Debug.Log("Dash recarregado ao tocar o chão!");
+        }
+
+        wasGrounded = isGrounded;
     }
 
     // Recebe o movimento do Input System
@@ -75,6 +103,10 @@ public class PlayerDash : MonoBehaviour
     {
         canDash = false;
         isDashing = true;
+        if (meshTrail != null)
+        {
+            meshTrail.ActivateTrail();
+        }
 
         // Verifica se o jogador está apertando alguma direção
         if (directionInput.magnitude > 0.1f)
@@ -102,6 +134,7 @@ public class PlayerDash : MonoBehaviour
             dashDirection = transform.forward;
         }
 
+        
         // Faz o personagem olhar para a direção do Dash
         transform.rotation = Quaternion.LookRotation(dashDirection);
 
