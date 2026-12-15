@@ -10,7 +10,7 @@ public class GameManager : MonoBehaviour
     public AudioClip resetSound;
     [SerializeField] private float resetDelay = 1f;
     [Tooltip("buildIndex das cenas em que a morte do player reinicia a fase")]
-    [SerializeField] private int[] resettableScenes = { 1, 2 };
+    [SerializeField] private int[] resettableScenes = { 1, 2, 3, 4 };
 
     private AudioSource audioSource;
 
