@@ -399,6 +399,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -2805836462993901802, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7118099357544846812, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
       propertyPath: m_LocalScale.z
       value: 31.851727
@@ -446,6 +450,10 @@ PrefabInstance:
     - target: {fileID: 8634187535313597045, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
       propertyPath: m_Name
       value: Pilar (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8634187535313597045, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -660,6 +668,10 @@ PrefabInstance:
     - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
       propertyPath: m_Name
       value: Parede (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1104,8 +1116,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0075869, y: 0.982367, z: -0.18227927, w: -0.040888466}
-  m_LocalPosition: {x: -0.0017025769, y: 1.3770223, z: 4.0470376}
+  m_LocalRotation: {x: -0.006907489, y: 0.98525596, z: -0.16595596, w: -0.041008737}
+  m_LocalPosition: {x: 0.039284825, y: 1.3770223, z: 4.5385566}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1694,6 +1706,10 @@ PrefabInstance:
     - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
       propertyPath: m_Name
       value: Parede
+      objectReference: {fileID: 0}
+    - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3077,6 +3093,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Parede (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3369,6 +3389,10 @@ PrefabInstance:
     - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
       propertyPath: m_Name
       value: Parede (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3738,6 +3762,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Parede (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3852,6 +3880,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Parede (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3957,6 +3989,10 @@ PrefabInstance:
     - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
       propertyPath: m_Name
       value: Parede (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4722,6 +4758,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -2805836462993901802, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7118099357544846812, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
       propertyPath: m_LocalScale.z
       value: 73.50107
@@ -4769,6 +4809,10 @@ PrefabInstance:
     - target: {fileID: 8634187535313597045, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
       propertyPath: m_Name
       value: Pilar (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8634187535313597045, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5574,6 +5618,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -2805836462993901802, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7118099357544846812, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
       propertyPath: m_LocalPosition.x
       value: 44.835663
@@ -5617,6 +5665,10 @@ PrefabInstance:
     - target: {fileID: 8634187535313597045, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
       propertyPath: m_Name
       value: Pilar (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8634187535313597045, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6366,6 +6418,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -2805836462993901802, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7118099357544846812, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
       propertyPath: m_LocalScale.z
       value: 60.57313
@@ -6413,6 +6469,10 @@ PrefabInstance:
     - target: {fileID: 8634187535313597045, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
       propertyPath: m_Name
       value: Pilar
+      objectReference: {fileID: 0}
+    - target: {fileID: 8634187535313597045, guid: 401c64629cfd4284b83d396a42f62036, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7303,6 +7363,10 @@ PrefabInstance:
     - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
       propertyPath: m_Name
       value: Parede (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7774979560273465685, guid: 9a478e62c7c76054598dcde3051dc001, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8315,7 +8379,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.366049
+      value: 8.857585
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalPosition.y
@@ -8323,23 +8387,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.6313725
+      value: -3.6721654
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.7234193
+      value: -0.7255468
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.13423125
+      value: -0.12221066
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.6658688
+      value: 0.667827
       objectReference: {fileID: 0}
     - target: {fileID: 7303529139629501519, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.123552695
+      value: -0.11248838
       objectReference: {fileID: 0}
     - target: {fileID: 8748587947139336599, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: jumpClip

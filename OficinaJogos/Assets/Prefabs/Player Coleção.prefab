@@ -24,6 +24,7 @@ GameObject:
   - component: {fileID: 155772774530839640}
   - component: {fileID: 5209445312866105834}
   - component: {fileID: 4016637298899080949}
+  - component: {fileID: 3805614149384990781}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -256,11 +257,11 @@ MonoBehaviour:
   - m_PersistentCalls:
       m_Calls: []
     m_ActionId: 446a9c35-648e-45d7-adcf-addfbd650c54
-    m_ActionName: 'Player/Charge Start[/XInputControllerWindows/rightTrigger,/XInputControllerWindows1/rightTrigger,/Mouse/leftButton]'
+    m_ActionName: 'Player/Charge Start[/XInputControllerWindows/rightTrigger,/Mouse/leftButton]'
   - m_PersistentCalls:
       m_Calls: []
     m_ActionId: 26c33277-395d-4e9f-a9f7-620b31095ef8
-    m_ActionName: 'Player/Charge Intensity[/XInputControllerWindows/leftStick/y,/XInputControllerWindows1/leftStick/y]'
+    m_ActionName: 'Player/Charge Intensity[/XInputControllerWindows/leftStick/y]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -303,9 +304,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05258add7a4d82d4fa1f1d79eee9e750, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player_Charge
-  chargeAction: {fileID: 0}
-  chargeMovementAction: {fileID: 0}
-  chargeIncreaseSpeed: 0.5
+  chargeAction: {fileID: 9131900800860828889, guid: 062667e319e1f4a4ea93d802e8539ca3, type: 3}
+  chargeMovementAction: {fileID: 8587944448965994466, guid: 062667e319e1f4a4ea93d802e8539ca3, type: 3}
+  chargeIncreaseSpeed: 1
   maxPullDistance: 300
   maxChargeForce: 50
   deathEnemyClip: {fileID: 8300000, guid: addc24ffbd1b0ef429c2c097bf56f0e7, type: 3}
@@ -580,6 +581,20 @@ MonoBehaviour:
   rotationOffset: {x: -90, y: 0, z: 0}
   positionOffset: {x: 0, y: 1.2, z: 0}
   mat: {fileID: 2100000, guid: 9c1b4611537eb9347a4a6f4b43c4e3fc, type: 2}
+--- !u!114 &3805614149384990781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1704759327931775383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26efae03dc706ff4d9133e719d226f84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerGoldenEffect
+  goldMaterial: {fileID: 2100000, guid: 8867d82ea5dee8c4182ffded3b1a5bf2, type: 2}
+  modelRoot: {fileID: 6380342484820205868}
 --- !u!1 &2529458233404518784
 GameObject:
   m_ObjectHideFlags: 0

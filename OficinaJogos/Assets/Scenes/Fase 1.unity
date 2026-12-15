@@ -30773,42 +30773,6 @@ PrefabInstance:
     m_TransformParent: {fileID: 131898812}
     m_Modifications:
     - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.size
-      value: 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_ActionId
-      value: 446a9c35-648e-45d7-adcf-addfbd650c54
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[7].m_ActionId
-      value: 26c33277-395d-4e9f-a9f7-620b31095ef8
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_ActionName
-      value: 'Player/Charge Start[/XInputControllerWindows/rightTrigger,/Mouse/leftButton]'
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[7].m_ActionName
-      value: 'Player/Charge Intensity[/XInputControllerWindows/leftStick/y]'
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_PersistentCalls.m_Calls.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 694968234}
@@ -30816,34 +30780,10 @@ PrefabInstance:
       propertyPath: m_ActionEvents.Array.data[4].m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 694968234}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 11500000, guid: 05258add7a4d82d4fa1f1d79eee9e750, type: 3}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 1679785275256778596, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: PlayerDash, Assembly-CSharp
-      objectReference: {fileID: 0}
     - target: {fileID: 2529458233404518784, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_Name
       value: "Player Cole\xE7\xE3o"
       objectReference: {fileID: 0}
-    - target: {fileID: 3157383279508439897, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 56a4494ff0b5be14cb9d6cb13f0601c3, type: 2}
-    - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: chargeAction
-      value: 
-      objectReference: {fileID: 9131900800860828889, guid: 062667e319e1f4a4ea93d802e8539ca3, type: 3}
     - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: chargeSlider
       value: 
@@ -30852,14 +30792,6 @@ PrefabInstance:
       propertyPath: sliderFillImage
       value: 
       objectReference: {fileID: 1498632638}
-    - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: chargeIncreaseSpeed
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5539686811648170682, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      propertyPath: chargeMovementAction
-      value: 
-      objectReference: {fileID: 8587944448965994466, guid: 062667e319e1f4a4ea93d802e8539ca3, type: 3}
     - target: {fileID: 7237142108786951479, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.0878716
@@ -30907,35 +30839,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1704759327931775383, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6473134113679531925}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
---- !u!4 &6473134113679531923 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6380342484820205868, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-  m_PrefabInstance: {fileID: 6473134113679531922}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &6473134113679531924 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1704759327931775383, guid: 769dedc0b88ef7546bd7490e0724cb79, type: 3}
-  m_PrefabInstance: {fileID: 6473134113679531922}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &6473134113679531925
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6473134113679531924}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 26efae03dc706ff4d9133e719d226f84, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerGoldenEffect
-  goldMaterial: {fileID: 2100000, guid: 8867d82ea5dee8c4182ffded3b1a5bf2, type: 2}
-  modelRoot: {fileID: 6473134113679531923}
 --- !u!1001 &7382980915923996068
 PrefabInstance:
   m_ObjectHideFlags: 0
